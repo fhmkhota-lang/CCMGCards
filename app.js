@@ -30,7 +30,7 @@ const CCMG_BLUE='#007DC5';
 const PUBLICATIONS = [
   {key:'athlonenews',           name:'Athlone News',            color:CCMG_BLUE, site:'athlonenews.co.za',            city:'Cape Town', region:'Western Cape', boxed:true, style:'panel'},
   {key:'atlanticsun',           name:'Atlantic Sun',            color:CCMG_BLUE, site:'atlanticsun.co.za',            city:'Cape Town', region:'Western Cape', boxed:true, style:'panel'},
-  {key:'bolander',              name:'Bolander',                color:'#B72079', site:'bolanderlifestyle.co.za',      city:'Cape Town', region:'Western Cape', boxed:true, style:'magazine'},
+  {key:'bolander',              name:'Bolander',                color:'#B72079', site:'bolanderlifestyle.co.za',      city:'Cape Town', region:'Western Cape', boxed:true, style:'panel'},
   {key:'capetowner',            name:'CapeTowner',              color:'#F0A830', site:'capetowner.co.za',             city:'Cape Town', region:'Western Cape', style:'lifestyle', ink:'#00183C'},
   {key:'constantiabergbulletin',name:'Constantiaberg Bulletin', color:CCMG_BLUE, site:'constantiabergbulletin.co.za', city:'Cape Town', region:'Western Cape', boxed:true, style:'panel'},
   {key:'dfa',                   name:'DFA',                     color:'#D2232A', site:'dfa.co.za',                    city:'Kimberley', region:'Northern Cape', style:'panel'},
